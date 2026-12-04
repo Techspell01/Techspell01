@@ -46,7 +46,7 @@ CARDS = [
     {"slug": "skills", "title": "Skills", "caption": "the toolbox", "accent": "#ff9f43", "icon": "code"},
     {"slug": "internships", "title": "Internships", "caption": "two in 2026", "accent": "#f2bf3a", "icon": "briefcase"},
     {"slug": "about", "title": "About me", "caption": "start here", "accent": "#ff7a59", "icon": None},
-    {"slug": "projects", "title": "Projects", "caption": "17 projects", "accent": "#2fc4a5", "icon": "layers"},
+    {"slug": "projects", "title": "Projects", "caption": "18 projects", "accent": "#2fc4a5", "icon": "layers"},
     {"slug": "education", "title": "Education", "caption": "B.Tech · 2027", "accent": "#4d9bff", "icon": "cap"},
     {"slug": "journey", "title": "Journey", "caption": "2024 → now", "accent": "#a47bff", "icon": "path"},
 ]
@@ -454,7 +454,7 @@ def back_about(svg: Svg, acc: str) -> str:
         "based in Kochi, Kerala. I build things end to end, from the database schema to the last screen, "
         "and I don't call a project done until it's deployed."), "body", 21, TXT2, CWID, 1.5)
     out = [out]
-    stats = [("18", "public repos"), ("8", "live apps"), ("2", "internships"), ("2", "mobile apps")]
+    stats = [("28", "public repos"), ("9", "live apps"), ("2", "internships"), ("2", "mobile apps")]
     tw, ty = (CWID - 3 * 16) / 4, y + 40
     for k, (num, label) in enumerate(stats):
         tx = CX0 + k * (tw + 16)
@@ -472,6 +472,11 @@ def back_about(svg: Svg, acc: str) -> str:
 G = "https://github.com/Techspell01/"
 PROJECTS = [
     ("Live on the web", [
+        ("Together", "watch a movie together, peer to peer",
+         "Two people watch the same movie from different homes. One picks the file and it streams straight to the "
+         "other over WebRTC, with webcams and shared play and pause. A Cloudflare Worker only introduces the two, "
+         "and a free TURN relay covers strict networks.",
+         "React · TypeScript · WebRTC · Cloudflare Workers", "https://together.together-signal.workers.dev", G + "together"),
         ("Campus Hub", "college events, QR passes, rosters",
          "Events, QR tickets and volunteer rosters for a college. The check-in code rotates every 30 seconds.",
          "Next.js · Postgres · Drizzle", "https://campus-hub-eight-rouge.vercel.app", G + "campus-hub"),
@@ -544,7 +549,7 @@ def back_projects(svg: Svg, acc: str) -> str:
     cw = (CWID - gap * 2) / 3
     for col, groups in enumerate(COLUMNS):
         x, y = CX0 + col * (cw + gap), CY0 - 22
-        out.append(tile(x, y, cw, 334, tint(acc, .92), tint(acc, .62)))
+        out.append(tile(x, y, cw, 370, tint(acc, .92), tint(acc, .62)))
         x, y = x + 18, y + 32
         for g in groups:
             label, items = PROJECTS[g]

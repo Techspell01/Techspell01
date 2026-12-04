@@ -8,6 +8,7 @@
 
 | Project | What it is | Built with | Links |
 |---|---|---|---|
+| **Together** | Two people watch the same movie from different homes. One picks the file and it streams straight to the other over WebRTC, with webcams and shared play and pause. A Cloudflare Worker only introduces the two, and a free TURN relay covers strict networks. | React · TypeScript · WebRTC · Cloudflare Workers | [Live](https://together.together-signal.workers.dev) · [Code](https://github.com/Techspell01/together) |
 | **Campus Hub** | Events, QR tickets and volunteer rosters for a college. The check-in code rotates every 30 seconds. | Next.js · Postgres · Drizzle | [Live](https://campus-hub-eight-rouge.vercel.app) · [Code](https://github.com/Techspell01/campus-hub) |
 | **Weee** | A shared app for couples: plans, a live shopping list, love notes and chat, all synced live. | React · Supabase · Web Push | [Live](https://homelist-tan.vercel.app) · [Code](https://github.com/Techspell01/weee-home) |
 | **Adukala.AI** | Tell it what's actually left in your fridge and it returns something you can cook tonight, not a shopping list. | React · Vite · Gemini · Groq | [Live](https://adukala-ai.vercel.app) · [Code](https://github.com/Techspell01/adukala.ai) |
