@@ -46,7 +46,7 @@ CARDS = [
     {"slug": "skills", "title": "Skills", "caption": "the toolbox", "accent": "#ff9f43", "icon": "code"},
     {"slug": "internships", "title": "Internships", "caption": "two in 2026", "accent": "#f2bf3a", "icon": "briefcase"},
     {"slug": "about", "title": "About me", "caption": "start here", "accent": "#ff7a59", "icon": None},
-    {"slug": "projects", "title": "Projects", "caption": "18 projects", "accent": "#2fc4a5", "icon": "layers"},
+    {"slug": "projects", "title": "Projects", "caption": "19 projects", "accent": "#2fc4a5", "icon": "layers"},
     {"slug": "education", "title": "Education", "caption": "B.Tech · 2027", "accent": "#4d9bff", "icon": "cap"},
     {"slug": "journey", "title": "Journey", "caption": "2024 → now", "accent": "#a47bff", "icon": "path"},
 ]
@@ -454,7 +454,7 @@ def back_about(svg: Svg, acc: str) -> str:
         "based in Kochi, Kerala. I build things end to end, from the database schema to the last screen, "
         "and I don't call a project done until it's deployed."), "body", 21, TXT2, CWID, 1.5)
     out = [out]
-    stats = [("28", "public repos"), ("9", "live apps"), ("2", "internships"), ("2", "mobile apps")]
+    stats = [("30", "public repos"), ("9", "live apps"), ("2", "internships"), ("2", "mobile apps")]
     tw, ty = (CWID - 3 * 16) / 4, y + 40
     for k, (num, label) in enumerate(stats):
         tx = CX0 + k * (tw + 16)
@@ -528,6 +528,10 @@ PROJECTS = [
          "Android · NFC", None, G + "nfc-habit-tracker"),
     ]),
     ("Also built", [
+        ("Frost Lock", "a see-through lock screen for Windows",
+         "Locks the PC behind lightly blurred live glass, so you can watch work finish while nobody can click or type "
+         "without your PIN. For friends and family, not a replacement for the Windows lock.",
+         "C# · WPF · Windows API", None, G + "frost-lock"),
         ("Expense Tracker", "Flask, and my very first repo",
          "A server-rendered Flask app, and the first thing I put on GitHub.",
          "Python · Flask", None, G + "expense_tracker"),

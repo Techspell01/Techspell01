@@ -38,6 +38,7 @@
 
 | Project | What it is | Built with | Links |
 |---|---|---|---|
+| **Frost Lock** | Locks the PC behind lightly blurred live glass, so you can watch work finish while nobody can click or type without your PIN. For friends and family, not a replacement for the Windows lock. | C# · WPF · Windows API | [Code](https://github.com/Techspell01/frost-lock) |
 | **Expense Tracker** | A server-rendered Flask app, and the first thing I put on GitHub. | Python · Flask | [Code](https://github.com/Techspell01/expense_tracker) |
 | **Pennundo** | A playful Kerala dating-app prototype: Google sign-in, a profile builder and a distance radar, in one HTML file. | HTML · JavaScript | [Code](https://github.com/Techspell01/pennundo-web) |
 | **Portfolio** | My portfolio site: one hand-built HTML file with no framework, template or build step. | HTML · CSS · JavaScript | [Live](https://techspell01.github.io/portfolio/) · [Code](https://github.com/Techspell01/portfolio) |
