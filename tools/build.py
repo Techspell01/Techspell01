@@ -492,8 +492,8 @@ PROJECTS = [
         ("MedReminder Circle", "med reminders the family can see",
          "Medication reminders shared with the family members who'd notice a missed dose.",
          "React · Vercel", "https://medreminder-tawny.vercel.app", G + "medreminder"),
-        ("BunkerMe", "attendance maths, as a PWA",
-         "An installable PWA for the attendance maths every student already does in their head.",
+        ("BunkerMe", "a one-tap pin-shooting arcade game",
+         "A one-tap arcade game: fire pins at a spinning wheel without hitting the others. It installs like an app.",
          "PWA · JavaScript", "https://bunkerme.vercel.app", G + "bunkerme"),
     ]),
     ("Data & ML", [
@@ -505,8 +505,8 @@ PROJECTS = [
          "Tells you whether a quoted price is fair, in all 14 Kerala districts. It pulls VFPCK and Agmarknet prices twice "
          "a day, drops outliers with a MAD z-score, compares districts, and adds gold, fuel and auto-fare rates.",
          "React · Supabase · SQL · Edge Functions", "https://sahi-daam-lime.vercel.app", G + "sahi-daam"),
-        ("Marketing Channel ROI", "1M GA sessions, BigQuery, chi-square",
-         "Tests whether channel performance gaps are real or noise. On about 1M Google Analytics sessions in BigQuery, "
+        ("Marketing Channel ROI", "902,755 sessions, BigQuery, chi-square",
+         "Tests whether channel performance gaps are real or noise. On 902,755 Google Analytics sessions in BigQuery, "
          "referral converts at 5.29% against 0.94% for organic search, confirmed with a chi-square test.",
          "Python · SQL · BigQuery · Power BI", None, G + "marketing-channel-roi-analysis"),
         ("Restaurant Recommender", "TF-IDF + cosine similarity",
